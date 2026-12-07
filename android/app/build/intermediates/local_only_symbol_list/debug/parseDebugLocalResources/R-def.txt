@@ -1,0 +1,25 @@
+R_DEF: Internal format may change without notice
+local
+id active
+id copies
+id fileName
+id history
+id jobList
+id login
+id logout
+id message
+id mode
+id pages
+id password
+id pick
+id send
+id submit
+id title
+id username
+id welcome
+layout activity_dashboard
+layout activity_jobs
+layout activity_login
+layout activity_request
+style AppTheme
+xml file_paths

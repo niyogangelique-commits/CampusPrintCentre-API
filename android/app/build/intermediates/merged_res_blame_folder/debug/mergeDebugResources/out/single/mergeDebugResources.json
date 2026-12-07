@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.campusprintcentre.app-debug-11:/layout_activity_dashboard.xml.flat",
+        "source": "com.campusprintcentre.app-main-13:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "com.campusprintcentre.app-debug-11:/layout_activity_request.xml.flat",
+        "source": "com.campusprintcentre.app-main-13:/layout/activity_request.xml"
+    },
+    {
+        "merged": "com.campusprintcentre.app-debug-11:/xml_file_paths.xml.flat",
+        "source": "com.campusprintcentre.app-main-13:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.campusprintcentre.app-debug-11:/layout_activity_jobs.xml.flat",
+        "source": "com.campusprintcentre.app-main-13:/layout/activity_jobs.xml"
+    },
+    {
+        "merged": "com.campusprintcentre.app-debug-11:/layout_activity_login.xml.flat",
+        "source": "com.campusprintcentre.app-main-13:/layout/activity_login.xml"
+    }
+]

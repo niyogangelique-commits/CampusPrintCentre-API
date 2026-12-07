@@ -1,0 +1,15 @@
+CAMPUS PRINT CENTRE - PRECONFIGURED DEMO ACCOUNTS
+
+Role: STAFF REQUESTER
+Username: staff.requester
+Password: Requester@2026
+
+Role: PRINT OPERATOR
+Username: print.operator
+Password: Operator@2026
+
+IMPORTANT:
+- These are demonstration credentials for the two seeded MySQL accounts.
+- Change both passwords before real deployment and regenerate password_hash values.
+- Import backend/schema.sql once into your AwardSpace MySQL database.
+- This project uses PHP and MySQL; this file is an account/setup handout, not a Python dependency list.
